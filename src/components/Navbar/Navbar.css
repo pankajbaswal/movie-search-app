@@ -1,0 +1,25 @@
+.Navbar-Wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border: 2px solid blueviolet;
+    background-color: white;
+}
+.Navbar-Wrapper div:nth-child(1){
+    font-size: xx-large;
+    letter-spacing: 10px;
+}
+
+
+.Navbar-Wrapper div:nth-child(2){
+    flex-basis: 45%;
+}
+
+
+.Navbar-Wrapper div:nth-child(2) input{
+    width: 100%;  
+    height: 25px; 
+    padding: 5px;
+    border-radius: 5px;
+}
